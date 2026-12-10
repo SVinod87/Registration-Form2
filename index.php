@@ -30,7 +30,7 @@ function show($text) {
 return htmlspecialchars($text);
 }
 ?>
-<!DOCTYPE html>
+<html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -41,7 +41,6 @@ return htmlspecialchars($text);
 body {
 font-family: Arial, sans-serif;
 background: #eef2f7;
-margin: 0;
 padding: 20px;
 }
 
@@ -76,9 +75,7 @@ text-align: center;
 background: #1f3a5f;
 color: white;
 padding: 10px;
-border: none;
 border-radius: 5px;
-text-decoration: none;
 cursor: pointer;
 }
 
